@@ -1,0 +1,35 @@
+KUBERNETES CONTAINER ESCAPE - PRESENTATION
+Cloud and IoT Security, ESI SBA
+
+
+HOW TO OPEN
+-----------
+Unzip this folder, then double-click  index.html
+It opens in any browser. Nothing to install.
+
+
+CONTROLS
+--------
+  Right arrow / Space ....... next slide
+  Left arrow ................ previous slide
+  F ......................... fullscreen (use this to present)
+  O ......................... overview of all slides
+  Esc ....................... close the overview
+  Home / End ................ first / last slide
+
+33 slides, six sections.
+
+
+A NOTE ON FONTS
+---------------
+The deck loads its fonts from Google Fonts, so keep an internet
+connection the first time you open it. Without one it still works,
+but the text falls back to your system fonts and the handwritten
+diagram labels will look different.
+
+
+CONTENTS
+--------
+  index.html ...... the presentation - open this one
+  assets/ ......... styles, code and images
+  favicon.png ..... browser tab icon
